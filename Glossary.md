@@ -13,6 +13,8 @@ This is the Glossary
 
 **owner:** In the context of 'habit owner' and 'habit event owner',...etc. A user who has created the object of the context (i.e. 'habit, 'habit event') granting them privileges to edit or delete said object. 
 
+**reverse chronological order:** new to old.
+
 **update:** the change of old data with new data
 
 **user ID:** the unique ID assigned to the user when register. Can be used to uniquely identify user.
@@ -20,3 +22,7 @@ This is the Glossary
 **user:** A registered user, can create habit event and be the owner of that event. Should be assigned a unique ID when register.
 
 **user profile:** A collection of detail info of a user, including register date, habits owned, following status for each habit, and ..?
+
+**view:** Has two meanings depending on context:
+* In the context of "A user can view habits", it means see (the act of looking)
+* In the context of "System returns to previous view", it means screen
