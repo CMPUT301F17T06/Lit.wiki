@@ -13,6 +13,8 @@ This is the Glossary
 * habit name
 * time stamp of when this habit event was created. 
 
+**location:** a particular place or a position in an area, represented by landmarks (such as roads, or buildings) or by numbers (i.e. coordinates)
+
 **owner:** In the context of 'habit owner' and 'habit event owner',...etc. A user who has created the object of the context (i.e. 'habit, 'habit event') granting them privileges to edit or delete said object. 
 
 **reverse chronological order:** new to old.
