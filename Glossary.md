@@ -13,8 +13,6 @@ This is the Glossary
 * habit name
 * time stamp of when this habit event was created. 
 
-**location:** a particular place or a position in an area, represented by landmarks (such as roads, or buildings) or by numbers (i.e. coordinates)
-
 **owner:** In the context of 'habit owner' and 'habit event owner',...etc. A user who has created the object of the context (i.e. 'habit, 'habit event') granting them privileges to edit or delete said object. 
 
 **reverse chronological order:** new to old.
@@ -33,8 +31,10 @@ This is the Glossary
 * In the context of "A user can view habits", it means see (the act of looking)
 * In the context of "System returns to previous view", it means screen
 
-**FilterHabitMap：**   a map contains the location of the habits in filtered habit list
+**FilterHabitMap：**   A map contains the location of the habits in filtered habit list
 
-**FollowingHabitMap:** a map contains locations of habits in the user following list
+**FollowingHabitMap:** A map contains locations of habits in the user following list
 
-**HabitDistanceMap:** a map contains locations of habits in user’s habits or following users’ habits that is within 5km  from user current location.
+**HabitDistanceMap:** A map contains locations of habits in user’s habits or following users’ habits that is within 5km  from user current location.
+
+**Following users:** Other users that grant the permission to be followed by user.
