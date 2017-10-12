@@ -58,6 +58,8 @@ As a participant, I want for each habit type, a visual and statistical habit sta
 Goal: Part 5  
 Status: **Incomplete**
 
+[Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
+
 ## Habit Events #
 ### US 02.01.01 #
 As a participant, I want to add a habit event to my habit history when I have done a habit as planned.  
@@ -101,12 +103,16 @@ Goal: Part 5
 Status: **Incomplete**  
 *Comment: --Bonus.*
 
+[Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
+
 ## Profile #
 ### US 03.01.01 #
 As a participant, I want to be uniquely identifiable.  
 Goal: Part 4  
 Status: **Incomplete**  
 *Comment: --How large of a task is this? Would we have to implement a login/sign up system?*
+
+[Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
 
 ## Habit History #
 ### US 04.01.01 #
@@ -125,6 +131,8 @@ As a participant, I want to filter my habit history list to show only habit even
 Goal: Part 5  
 Status: **Incomplete**
 
+[Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
+
 ## Habit Following and Sharing #
 ### US 05.01.01 #
 As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.  
@@ -141,6 +149,8 @@ Status: **Incomplete**
 As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.  
 Goal: Part 5  
 Status: **Incomplete**
+
+[Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
 
 ## Geolocation and Maps #
 ### US 06.01.01 #
@@ -163,9 +173,13 @@ As a participant, I want to highlight habit events of mine or by participants I 
 Goal: Part 5  
 Status: **Incomplete**
 
+[Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
+
 ## Offline Behavior #
 ### US 07.01.01 #
 As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.  
 Goal: Part 5  
 Status: **Incomplete**  
 *Comment: --Could be done at the same time we start implementing the web service, whenever that is.*
+
+[Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
