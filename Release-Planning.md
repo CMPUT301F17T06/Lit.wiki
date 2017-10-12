@@ -88,10 +88,11 @@ Status: **Incomplete**
 
 ### US 02.08.01 #
 As a participant, I want a notification for when I fail to complete a habit on time.  
-Goal: Part 5 --Bonus  
-Status: **Incomplete**
+Goal: Part 5  
+Status: **Incomplete**  
+*Comment: --Bonus.*
 
-##Profile
+## Profile #
 ### US 03.01.01 #
 As a participant, I want to be uniquely identifiable.  
 Goal: Part 4  
