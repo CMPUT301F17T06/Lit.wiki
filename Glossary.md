@@ -1,13 +1,13 @@
 This is the Glossary
 
-**habit name: ** means exactly the title name of the habit.
+**habit name:** means exactly the title name of the habit.
 
-**habit event ID: ** the unique ID assigned to a habit when created. Can be used to uniquely identify habit.
+**habit event ID:** the unique ID assigned to a habit when created. Can be used to uniquely identify habit.
 
-**habit event: ** A combination of habit name, and its detail info (includes: reason, frequency, owner ..?). Each habit event will be assigned a unique habit event ID.
+**habit event:** A combination of habit name, and its detail info (includes: reason, frequency, owner ..?). Each habit event will be assigned a unique habit event ID.
 
-**user ID: ** the unique ID assigned to the user when register. Can be used to uniquely identify user.
+**user ID:** the unique ID assigned to the user when register. Can be used to uniquely identify user.
 
-**user: ** A registered user, can create habit event and be the owner of that event. Should be assigned a unique ID when register.
+**user:** A registered user, can create habit event and be the owner of that event. Should be assigned a unique ID when register.
 
-**user profile: ** A collection of detail info of a user, including register date, habits owned, following status for each habit, and ..?
+**user profile:** A collection of detail info of a user, including register date, habits owned, following status for each habit, and ..?
