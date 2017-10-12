@@ -224,59 +224,109 @@
  * N/A
 
 # 04.01.01
+
 **User Needs:** As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).
+
 **Use Case Name:** ViewHabitHistory
+
 **Goal:** view the users habit history
+
 **Trigger:** user selects view habit history
+
 **Precondition:** user must be the owner of habit history
+
 **Postcondition:** On success, a list of the user habit events are displayed, sorted from most recent to least recent
+
 **Basic Flow:**
-* User selects view habit history 
-* System lists habit events in reverse chronological order
+
+ * User selects view habit history 
+
+ * System lists habit events in reverse chronological order
+
 **Alternate Flow:**
-* User may edit or delete habit event 
-* System updates habit history
+
+ * User may edit or delete habit event
+ 
+ * System updates habit history
+
 **Exception:** If system doesn’t find any habit events for the user
-* System displays a message notifying user that there are no habit events to display
+
+ * System displays a message notifying user that there are no habit events to display
 
 # 04.02.01
+
 **User Needs:** As a participant, I want to filter my habit history list to show only a particular type of habit.
+
 **Use Case Name:** FilterHabitHistoryType
+
 **Goal:** view the habit history of particular habits
+
 **Trigger:** user selects add habit type filter
+
 **Precondition:** user must be the owner of habit history
+
 **Postcondition:** On success, a list of the user habit events that are specific to a type of habit are displayed
+
 **Basic Flow:**
-* User selects add habit type filter 
-* System lists habit types and prompts user to select 
-* User selects habit types
-* System prompts user to confirm or cancel
-* User selects confirm
-* System displays a list of habit events that are of the selected types 
+
+ * User selects add habit type filter 
+
+ * System lists habit types and prompts user to select 
+
+ * User selects habit types
+
+ * System prompts user to confirm or cancel
+
+ * User selects confirm
+
+ * System displays a list of habit events that are of the selected types 
+
 **Alternate Flow:**
-* User selects cancel
-* System returns to previous view
+
+ * User selects cancel
+
+ * System returns to previous view
+
 **Exception:**If system doesn’t find any habit events of the selected habit types
-* System displays a message notifying user that there are no habit events to display
+
+ * System displays a message notifying user that there are no habit events to display
 
 # 04.03.01
+
 **User Needs:** As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
+
 **Use Case Name:** FilterHabitHistoryComment
+
 **Goal:** view the habit history with certain comments
+
 **Trigger:** user selects add habit comment filter
+
 **Precondition:** user must be the owner of habit history
+
 **Postcondition:** On success, a list of the user habit events that have a specific text in the comment are displayed
+
 **Basic Flow:**
+
 * User selects add comment filter 
+
 * System prompts user to input text
+
 * User inputs text
+
 * System prompts user to confirm or cancel
+
 * User selects confirm
+
 * System displays a list of habit events that have the given text in the comments
+
 **Alternate Flow:**
+
 * User selects cancel
+
 * System returns to previous view
+
 **Exception:**If system doesn’t find any habit events that have the specific text in the comment 
+
 * System displays a message notifying user that there are no habit events to display
 
 
