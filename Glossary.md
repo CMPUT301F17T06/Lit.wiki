@@ -2,8 +2,6 @@ This is the Glossary
 
 **filter:** an object that blocks things with certain characteristics while allowing the rest to pass through.
 
-**following:** keeping in check the status and events of the user being followed.
-
 **habit name:** means exactly the title name of the habit.
 
 **habit event ID:** the unique ID assigned to a habit when created. Can be used to uniquely identify habit.
@@ -14,8 +12,6 @@ This is the Glossary
 * habit ID
 * habit name
 * time stamp of when this habit event was created. 
-
-**map:** an image containing information about an area of landing, such as roads, buildings, public transportation lines, ...etc.
 
 **owner:** In the context of 'habit owner' and 'habit event owner',...etc. A user who has created the object of the context (i.e. 'habit, 'habit event') granting them privileges to edit or delete said object. 
 
@@ -34,3 +30,9 @@ This is the Glossary
 **view:** Has two meanings depending on context:
 * In the context of "A user can view habits", it means see (the act of looking)
 * In the context of "System returns to previous view", it means screen
+
+**FilterHabitMap：**   a map contains the location of the habits in filtered habit list
+
+**FollowingHabitMap:** a map contains locations of habits in the user following list
+
+**HabitDistanceMap:** a map contains locations of habits in user’s habits or following users’ habits that is within 5km  from user current location.
