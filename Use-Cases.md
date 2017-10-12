@@ -203,6 +203,209 @@
 
 * If there is no habit exist, show a message
 
+# 02.01.01
+
+**User Needs:** As a participant, I want to add a habit event to my habit history when I have done a habit as planned.
+
+**Use Case Name:** AddHabitEvent
+
+**Goal:** the user can add habit event to user habit history 
+
+**Trigger:** user selects the add habit event   
+
+**Precondition:** user must select a planned habit, and user must be owner of the habit  
+
+**Postcondition:** On success, a habit event is added to the user’s habit history
+
+**Basic Flow:**
+
+* User selects add habit event   
+
+* System displays a list of planned habits of the user, prompts the user to select a habit, and to confirm or cancel
+
+* User selects a habit  and selects confirm
+
+* System adds habit event to user habit history  
+
+**Alternate Flow:**
+
+* User selects cancel
+
+* System returns to previous view   
+
+# 02.02.01
+
+**User Needs:** As a participant, I want a habit event to have an optional comment of no more than 20 characters.
+
+**Use Case Name:** AddEventComment
+
+**Goal:** the user can add comments to habit events
+
+**Trigger:** user selects the add comment to habit event
+
+**Precondition:** user must be the owner of the habit event and comment must be 20 characters at most
+
+**Postcondition:** On success, a comment is added to the user’s habit event
+
+**Basic Flow:**
+
+* User selects add comment to habit event
+
+* System displays a text box, prompts user to input comment, and to confirm or cancel
+
+* User types comment and selects confirm
+
+* System adds comment to habit event
+
+**Alternate Flow:**
+
+* User selects cancel
+
+* System returns to previous view   
+
+
+# 02.03.01
+
+**User Needs:** As a participant, I want a habit event to have an optional photograph to record what happened 
+
+**Use Case Name:** AddEventPhoto
+
+**Goal:** the user can add photos to habit events
+
+**Trigger:** user selects the add photo to habit event
+
+**Precondition:** user must be the owner of the habit event
+
+**Postcondition:** On success, a photo is added to the user’s habit event
+
+**Basic Flow:**
+
+* User selects add photo to habit event
+
+* System prompts user to provide, the photo and to confirm or cancel
+
+* User provides photo
+
+* System adds photo to habit event
+
+**Alternate Flow:**
+
+* User selects cancel
+
+* System returns to previous view   
+
+
+# 02.04.01
+
+**User Needs:** As a participant, I want to view a given habit event and all its available details
+
+**Use Case Name:** ViewHabitEvent
+
+**Goal:** the user can view a habit event and all its available details
+
+**Trigger:** user selects a habit event
+
+**Precondition:** user must be the owner of the habit event, or has permission from the owner of the habit event 
+
+**Postcondition:** On success, a habit event is displayed with all its available information
+
+**Basic Flow:**
+
+* User selects a habit event 
+
+* System displays habit event with all its available information
+
+
+# 02.05.01
+
+**User Needs:** As a participant, I want to edit the details of a habit event of mine.
+
+**Use Case Name:** EditHabitEvent
+
+**Goal:** the user can edit the details of a habit event
+
+**Trigger:** user selects edit habit event
+
+**Precondition:** user must be the owner of the habit event
+
+**Postcondition:** On success, a habit event is updated with all the user edits
+
+**Basic Flow:**
+
+* User selects edit a habit event 
+
+* System displays habit event with all its editable details with options to save or cancel changes
+
+* User edits habit details and selects to save changes 
+
+* System applies changes to the habit event
+
+**Alternate Flow:**
+
+* User selects cancel
+
+* System disregards edits and goes back to previous view   
+
+
+# 02.06.01
+
+**User Needs:** As a participant, I want to delete a habit event of mine
+
+**Use Case Name:** DeleteHabitEvent
+
+**Goal:** the user can delete a habit event
+
+**Trigger:** user selects delete habit event
+
+**Precondition:** user must be the owner of the habit event
+
+**Postcondition:** On success, a habit event deleted and removed from user habit history
+
+**Basic Flow:**
+
+* User selects delete a habit event 
+
+* System displays a warning and prompts user to confirm or cancel
+
+* User selects confirm
+
+* System deletes habit event and updates habit history to reflect this change
+
+**Alternate Flow:**
+
+* User selects cancel
+
+* System returns to previous view   
+
+# 02.07.01
+
+**User Needs:** As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
+
+**Use Case Name:** ImageLimits
+
+**Goal:** all stored photographic images are under 65536 bytes each
+
+**Trigger:** a photographic image is uploaded 
+
+**Precondition:** N/A
+
+**Postcondition:** On success, the photographic image is either stored or a warning is displayed
+
+**Basic Flow:**
+
+* User uploads a photographic images 
+
+* System checks the size of the photographic image is under 65536 
+
+* System accepts photographic image
+
+**Alternate Flow:**
+
+* System checks the size of the photographic image is equal to or above 65536 
+
+* System displays a warning message to user 
+
+
 # 03.01.01
 
 **Use case Name:** UniqueIdentifier
@@ -287,7 +490,7 @@
 
  * System returns to previous view
 
-**Exception:**If system doesn’t find any habit events of the selected habit types
+**Exception:** If system doesn’t find any habit events of the selected habit types
 
  * System displays a message notifying user that there are no habit events to display
 
@@ -307,27 +510,27 @@
 
 **Basic Flow:**
 
-* User selects add comment filter 
+ * User selects add comment filter 
 
-* System prompts user to input text
+ * System prompts user to input text
 
-* User inputs text
+ * User inputs text
 
-* System prompts user to confirm or cancel
+ * System prompts user to confirm or cancel
 
-* User selects confirm
+ * User selects confirm
 
-* System displays a list of habit events that have the given text in the comments
+ * System displays a list of habit events that have the given text in the comments
 
 **Alternate Flow:**
 
-* User selects cancel
+ * User selects cancel
 
-* System returns to previous view
+ * System returns to previous view
 
-**Exception:**If system doesn’t find any habit events that have the specific text in the comment 
+**Exception:** If system doesn’t find any habit events that have the specific text in the comment 
 
-* System displays a message notifying user that there are no habit events to display
+ * System displays a message notifying user that there are no habit events to display
 
 
 
