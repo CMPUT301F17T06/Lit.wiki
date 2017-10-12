@@ -79,7 +79,7 @@
 
  * User may allowed to edit detail
 
-*User chooses to save changes
+ * User chooses to save changes
 
 # 01.04.01
 
