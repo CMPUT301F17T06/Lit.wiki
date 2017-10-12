@@ -1,123 +1,227 @@
 # 01.01.01
 **Use case Name:** AddHabit
+
 **Goal:** add habit event to user’s habit list
+
 **Trigger:** User chooses the add habit option
+
 **Precondition:** N/A
+
 **Postcondition:** On success, a new habit is added to the user’s habit list, and updated
+
 **Basic flow:**
-*User click on add habit option
-*User type in habit name
-*User enters detail info of the habit (optional)
-*User chooses to save the habit event and the system adds the habit event to the habit list
+
+ * User click on add habit option
+
+ * User type in habit name
+
+ * User enters detail info of the habit (optional)
+
+ * User chooses to save the habit event and the system adds the habit event to the habit list
+
 **Alternative flow:**
-*The user may choose to cancel
-*The system does not save the habit and goes back to the previous view
-*The habit has already exist, show error message
+
+ * The user may choose to cancel
+
+ * The system does not save the habit and goes back to the previous view
+
+ * The habit has already exist, show error message
+
 # 01.02.01
 
 **Use case Name:** SetHabitFrequency
+
 **Goal:** set frequency(times per week) for a habit
+
 **Trigger:** user select a habit
+
 **Precondition:** the habit exists, user is the owner of that habit
+
 **Postcondition:** on success, frequency of the habit is set and updated
+
 **Basic flow:**
-*User selects a habit
-*User enters the detail view of the selected habit
-*User set habit frequency
-*User chooses to save the frequency set
+
+ * User selects a habit
+
+ * User enters the detail view of the selected habit
+
+ * User set habit frequency
+
+ * User chooses to save the frequency set
+
 **Alternative flow:**
-*User may choose to cancel change
+
+ * User may choose to cancel change
+
 # 01.03.01
+
 **Use case Name:** ViewHabitDetail
+
 **Goal:** show detail page of a habit
+
 **Trigger:** user click on a habit
+
 **Precondition:** the habit exist
+
 **Postcondition:** on success, bring user to the corresponding habit detail view
+
 **Basic flow:**
-*User clicks on habit
-*User enters the detail view of that habit
-*User may choose to quit
-*User goes back to previous view
+
+ * User clicks on habit
+
+ * User enters the detail view of that habit
+
+ * User may choose to quit
+
+ * User goes back to previous view
+
 **Alternative flow:** 
-*User may allowed to edit detail
+
+ * User may allowed to edit detail
+
 *User chooses to save changes
 
 # 01.04.01
+
 **Use case Name:** EditHabitFdetail
+
 **Goal:** Edit detail of a habit
+
 **Trigger:** User choose to edit detail when in the detail view of that habit
+
 **Precondition:** habit exist, user must be the owner of that habit
+
 **Postcondition:** on success, the detail is modified and saved and updated
+
 **Basic flow:**
-*User click on that habit
-*User enters detail view of that habit
-*User may choose to modify detail of that habit
-*User may choose to save the changes
-*System goes back to habit detail view
+
+ * User click on that habit
+
+ * User enters detail view of that habit
+
+ * User may choose to modify detail of that habit
+
+ * User may choose to save the changes
+
+ * System goes back to habit detail view
+
 **Alternative flow:** 
-*User may choose to cancel
-*System does not update changes
-*User may choose to go back to habit detail view
+
+ * User may choose to cancel
+
+ * System does not update changes
+
+ * User may choose to go back to habit detail view
 
 # 01.05.01
+
 **Use case Name:** DeleteHabit
+
 **Goal:** user deletes a habit of theirs from their own habit list
+
 **Trigger:** user selects the delete event option when in habit detail view
+
 **Precondition:** habit must exist and user must be the owner of that habit
+
 **Postcondition:** on success, the habit event is removed from the user’s habit list
+
 **Basic flow:**
-*On the habit detail view, the user chooses the delete option
-*System removes the habit event from the user’s habit list
-*Habit list is updated
+
+ * On the habit detail view, the user chooses the delete option
+
+ * System removes the habit event from the user’s habit list
+
+ * Habit list is updated
+
 **Alternative flow:** 
+
 * N/A
 
 # 01.06.01
+
 **Use case Name:** SetHabitInfoLength
+
 **Goal:** user set the habit title no more than 20 characters and habit reason to be no more than 30 characters
+
 **Trigger:** user choose the “Set Format” option in habit detail view
+
 **Precondition:** the habit must exist and user must be the owner of that habit
+
 **Postcondition:** on success, the habit title is set to be no more than 20 characters and habit reason is no more than 30 characters
+
 **Basic flow:**
-*User choose the “Set format” option in habit detail view
-*The habit title is set to be no more than 20 characters and habit reason no more than 30 characters
+
+ * User choose the “Set format” option in habit detail view
+
+ * The habit title is set to be no more than 20 characters and habit reason no more than 30 characters
+
 **Alternative flow:**
- N/A
+
+* N/A
 
 # 01.07.01
+
 **Use case Name:** SeeTodayHabit
+
 **Goal:** show user’s today’s habits
+
 **Trigger:** user choose “show my today habit” option
+
 **Precondition:** N/A
+
 **Postcondition:** user’s today’s habit is exhibited on view
+
 **Basic flow:**
-*User choose “show my today’s habit” option
-*Any habit that scheduled to day in his habit list is shown
+
+ * User choose “show my today’s habit” option
+
+ * Any habit that scheduled to day in his habit list is shown
+
 **Alternative flow:** 
+
 * If the user does not have any habit, display a message
 
 # 01.08.01
+
 **Use case Name:** ShowHabitStatus
+
 **Goal:** Display visual and statistical indicator showing user’s following status for each habit
+
 **Trigger:** User choose the “show status” option
+
 **Precondition:** N/A
+
 **Postcondition:** Visual and statistical indicator showing user’s following statu for each habit
+
 **Basic flow:**
-*User chooses the “show status” option
-*Visual and statistical indicator showing user’s following status for each habit is displayed
+
+ * User chooses the “show status” option
+
+ * Visual and statistical indicator showing user’s following status for each habit is displayed
+
 **Alternative flow:** 
+
 * If there is no habit exist, show a message
 
 # 03.01.01
+
 **Use case Name:** UniqueIdentifier
+
 **Goal:** Uniquely identify each user
+
 **Trigger:** N/A
+
 **Precondition:** N/A
+
 **Postcondition:** N/A
+
 **Basic flow:**
-*Assign a unique ID to each user when register
+
+ * Assign a unique ID to each user when register
+
 **Alternative flow:** 
- N/A
+
+ * N/A
 
 
 
