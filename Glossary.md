@@ -17,6 +17,8 @@ This is the Glossary
 
 **reverse chronological order:** new to old.
 
+**system:** a program that contains codes which allows the app function 
+
 **update:** the change of old data with new data
 
 **user ID:** the unique ID assigned to the user when register. Can be used to uniquely identify user.
