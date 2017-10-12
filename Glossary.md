@@ -2,6 +2,8 @@ This is the Glossary
 
 **filter:** an object that blocks things with certain characteristics while allowing the rest to pass through.
 
+**following:** keeping in check the status and events of the user being followed.
+
 **habit name:** means exactly the title name of the habit.
 
 **habit event ID:** the unique ID assigned to a habit when created. Can be used to uniquely identify habit.
