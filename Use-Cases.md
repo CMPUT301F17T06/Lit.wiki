@@ -83,7 +83,7 @@
 
 # 01.04.01
 
-**Use case Name:** EditHabitFdetail
+**Use case Name:** EditHabitdetail
 
 **Goal:** Edit detail of a habit
 
@@ -299,4 +299,130 @@
 **Exception:** User has not followed any other users  
 
 * Empty list is displayed  
+
+# 06.01.01
+**Use Case Name:** AttachLocation  
+
+**Goal:** User can choose to add his current location attach to the habit event   
+
+**Trigger:** User selects to enter his current location in the attach location option  
+
+**Precondition:** User know his location  
+
+**Postcondition:** On success, user's habit event with current location as well as other details are displayed  
+
+**Basic Flow:**  
+
+* User select the habit event detail option  
+
+* System show the habit event detail and options  
+
+* User selected attach location option  
+
+* System prompted to enter location  
+
+* User enter the location and select confirm  
+
+* System display the habit event with current location  
+
+# 06.02.01
+**Use Case Name:** FilterHabitMap  
+
+**Goal:** User can choose to view a map from filtered habit history list that contains and display all habit events in the list with their location   
+
+**Trigger:** User selects the view map option in the filter option  
+
+**Precondition:** User has non-empty filtered habit history list, and some habit in the list have the attached location  
+
+**Postcondition:** On success, a map that contains and display all habit events with their location  
+
+**Basic Flow:**
+
+* User navigate to filtered habit history list  
+
+* System display the filtered habit history list  
+
+* User select the view map option   
+
+* System display the map with habits event location  
+
+**Exception:** If user's filtered habit history list is empty or no habit has location  
+
+* Show a message that tells the user no result is found  
+
+# 06.03.01
+**Use Case Name:** FollowingHabitMap  
+
+**Goal:** User can choose to view a map that contains and display all other users' recent habit event with their location in his following list  
+
+**Trigger:** User selects the view map option in the filter option  
+
+**Precondition:** User has a non-empty following list, and some habits in the following list has location  
+
+**Postcondition:** On success, a map that contains and display all other users' recent habit event with their location will show up  
+
+**Basic Flow:**  
+
+* User navigate to Following list  
+
+* System display the Following list  
+
+* User select the view map option   
+
+* System display the map with habits event location  
+
+**Exception:** If user's filtered habit history list is empty or no habit has location  
+
+* Show a message that tells the user no result is found  
+
+# 06.04.01
+**Use Case Name:** HabitMapDistance  
+
+**Goal:** An expansion of the FollowingHabitMap use case  
+
+* Now the map display the user habits or following users that have locations within 5km of the user's current location  
+
+**Trigger:** User selects the view map option with distance, and select user’s habits or following users’ habit   
+
+**Precondition:** User has a non-empty following list, and some habits in the following list or user’s habits list has location  
+
+**Postcondition:** On success, a map that contains and display user’s habits event within 5km of user's current location  
+
+**Basic Flow:** 
+
+* User navigate to Following list or user’s habit list  
+
+* System display the Following list or user’s habit list  
+
+* User select the view map option with distance  
+
+* System display the map with habits event location that are within 5km of user’s current location  
+
+**Exception:** If user's following list is empty or user’s habit list is empty or no habit has location or no habit within 5km  
+ 
+* Show a message that tells the user no result is found  
+
+# 07.01.01
+**Use Case Name:** EditOffline  
+
+**Goal:** the user can do the edit and delete activities to the habits offline and the updates will automatically be uploaded once user is connected  
+
+**Trigger:** User selects the edit or delete option when viewing a habit event (offline)  
+
+**Precondition:** The user must be the owner of the habit event  
+
+**Postcondition:** On success, the new formatted habit event is saved locally and will be ready to upload as user become connected
+
+**Basic Flow:**
+
+* User select the edit or delete option when viewing a habit event  
+
+* System show the detail value of event edit page or delete the event  
+
+* System store the modified habit event locally ready to upload  
+
+* Connected, system upload the modified habit event  
+
+
+
 
