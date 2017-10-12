@@ -679,7 +679,12 @@
 
 * System display the map with habits event location  
 
-**Exception:** If user's filtered habit history list is empty or no habit has location  
+**Exception:** 
+1. If user's filtered habit history list is empty  
+
+* Show a Map with all user habits location  
+
+2. no habit has location   
 
 * Show a message that tells the user no result is found  
 
@@ -713,9 +718,9 @@
 # 07.01.01
 **Use Case Name:** EditOffline  
 
-**Goal:** the user can do the edit and delete activities to the habits offline and the updates will automatically be uploaded once user is connected  
+**Goal:** The user can do the edit and delete activities to the habits offline and the updates will automatically be uploaded once user is connected  
 
-**Trigger:** User selects the edit or delete option when viewing a habit event (offline)  
+**Trigger:** User selects the edit or delete option when viewing habits event (offline)  
 
 **Precondition:** The user must be the owner of the habit event  
 
