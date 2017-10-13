@@ -1,2 +1,2 @@
 # Storyboard
-![](Images/Untitled drawing.jpg)
+![](https://imgur.com/TTLmAaR)
