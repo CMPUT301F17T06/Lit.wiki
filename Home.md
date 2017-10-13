@@ -1,1 +1,2 @@
-Welcome to the Lit wiki!
+# Welcome to the Lit app Wiki
+![](https://i.imgur.com/3oRcEKf.png)
