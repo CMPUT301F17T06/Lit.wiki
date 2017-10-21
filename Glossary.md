@@ -2,7 +2,13 @@ This is the Glossary
 
 **filter:** an object that blocks things with certain characteristics while allowing the rest to pass through.
 
-**habit name:** means exactly the title name of the habit.
+**Habit: ** A Habit class object created owned by a user. Has attribute title, schedule, location, etc..
+
+**Location: ** A Location class object. Used as an attribute of Habit.
+
+**habit title:** means exactly the title string attribute of habit class object
+
+**habit location:** A Location attribute set by the user when habit created, indicating where the habit should take place.
 
 **habit event ID:** the unique ID assigned to a habit when created. Can be used to uniquely identify habit.
 
@@ -11,7 +17,7 @@ This is the Glossary
 **habit history:** A list of habit events. Each entry will contain minimal information regarding habit event that is sufficient to differentiate it. This includes but not limited to:
 * habit ID
 * habit name
-* time stamp of when this habit event was created. 
+* timestamp of when this habit event was created. 
 
 **owner:** In the context of 'habit owner' and 'habit event owner',...etc. A user who has created the object of the context (i.e. 'habit, 'habit event') granting them privileges to edit or delete said object. 
 
