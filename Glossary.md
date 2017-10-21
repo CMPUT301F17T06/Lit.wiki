@@ -2,9 +2,9 @@ This is the Glossary
 
 **filter:** an object that blocks things with certain characteristics while allowing the rest to pass through.
 
-**Habit: ** A Habit class object created owned by a user. Has attribute title, schedule, location, etc..
+**Habit:** A Habit class object created owned by a user. Has attribute title, schedule, location, etc..
 
-**Location: ** A Location class object. Used as an attribute of Habit.
+**Location:** A Location class object. Used as an attribute of Habit.
 
 **habit title:** means exactly the title string attribute of habit class object
 
