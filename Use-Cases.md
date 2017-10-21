@@ -139,7 +139,7 @@
 
 # 01.06.01
 
-**Use case Name:** SetHabitInfoLength
+**Use case Name:** SetHabitInfoFormat
 
 **Goal:** user set the habit title no more than 20 characters and habit reason to be no more than 30 characters
 
