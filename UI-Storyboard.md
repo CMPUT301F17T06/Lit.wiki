@@ -1,5 +1,5 @@
 # Storyboard
-Scenario: 
+Example Scenario: 
 - User will sign in with their account and check off their habit of playing guitar as done for the day. 
 - User will then add a new habit to remind them to set their alarm.
 - User then goes to view their old habits
