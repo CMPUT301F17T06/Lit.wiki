@@ -1,7 +1,7 @@
 # UI Mockup
-![](https://imgur.com/uFNuISp)
-![](https://imgur.com/dCSwrS6)
-![](https://imgur.com/zrHE4HB)
-![](https://imgur.com/Fn2yxnT)
-![](https://imgur.com/mDJUNMT)
-![](https://imgur.com/PQi5Nu6)
+![](https://i.imgur.com/uFNuISp.png)
+![](https://i.imgur.com/dCSwrS6.png)
+![](https://i.imgur.com/zrHE4HB.png)
+![](https://i.imgur.com/Fn2yxnT.png)
+![](https://i.imgur.com/mDJUNMT.png)
+![](https://i.imgur.com/PQi5Nu6.png)
