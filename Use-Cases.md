@@ -1,11 +1,11 @@
 # 01.01.01
 **Use case Name:** AddHabit
 
-**Goal:** add habit event to user’s habit list
+**Goal:** Add habit event to user’s habit list
 
 **Trigger:** User chooses the add habit option
 
-**Precondition:** N/A
+**Precondition:** User know what habit to add
 
 **Postcondition:** On success, a new habit is added to the user’s habit list, and updated
 
@@ -31,13 +31,13 @@
 
 **Use case Name:** SetHabitFrequency
 
-**Goal:** set frequency(times per week) for a habit
+**Goal:** Set frequency(times per week) for a habit
 
-**Trigger:** user select a habit
+**Trigger:** User select a habit
 
-**Precondition:** the habit exists, user is the owner of that habit
+**Precondition:** The habit exists, user is the owner of that habit
 
-**Postcondition:** on success, frequency of the habit is set and updated
+**Postcondition:** On success, frequency of the habit is set and updated
 
 **Basic flow:**
 
@@ -57,13 +57,13 @@
 
 **Use case Name:** ViewHabitDetail
 
-**Goal:** show detail page of a habit
+**Goal:** Show detail page of a habit
 
-**Trigger:** user click on a habit
+**Trigger:** User click on a habit
 
-**Precondition:** the habit exist
+**Precondition:** The habit which user want to check is exist
 
-**Postcondition:** on success, bring user to the corresponding habit detail view
+**Postcondition:** On success, bring user to the corresponding habit detail view
 
 **Basic flow:**
 
@@ -89,9 +89,9 @@
 
 **Trigger:** User choose to edit detail when in the detail view of that habit
 
-**Precondition:** habit exist, user must be the owner of that habit
+**Precondition:** Habit exist, user must be the owner of that habit
 
-**Postcondition:** on success, the detail is modified and saved and updated
+**Postcondition:** On success, the detail is modified and saved and updated
 
 **Basic flow:**
 
@@ -117,13 +117,13 @@
 
 **Use case Name:** DeleteHabit
 
-**Goal:** user deletes a habit of theirs from their own habit list
+**Goal:** User deletes a habit of theirs from their own habit list
 
-**Trigger:** user selects the delete event option when in habit detail view
+**Trigger:** User selects the delete event option when in habit detail view
 
-**Precondition:** habit must exist and user must be the owner of that habit
+**Precondition:** Habit must exist and user must be the owner of that habit
 
-**Postcondition:** on success, the habit event is removed from the user’s habit list
+**Postcondition:** On success, the habit event is removed from the user’s habit list
 
 **Basic flow:**
 
@@ -133,21 +133,17 @@
 
  * Habit list is updated
 
-**Alternative flow:** 
-
-* N/A
-
 # 01.06.01
 
 **Use case Name:** SetHabitInfoFormat
 
-**Goal:** user set the habit title no more than 20 characters and habit reason to be no more than 30 characters
+**Goal:** User set the habit title no more than 20 characters and habit reason to be no more than 30 characters
 
-**Trigger:** user choose the “Set Format” option in habit detail view
+**Trigger:** User choose the “Set Format” option in habit detail view
 
-**Precondition:** the habit must exist and user must be the owner of that habit
+**Precondition:** The habit must exist and user must be the owner of that habit
 
-**Postcondition:** on success, the habit title is set to be no more than 20 characters and habit reason is no more than 30 characters
+**Postcondition:** On success, the habit title is set to be no more than 20 characters and habit reason is no more than 30 characters
 
 **Basic flow:**
 
@@ -157,19 +153,21 @@
 
 **Alternative flow:**
 
-* N/A
+* The habit title or habit reason over the limit
+
+* Error showing, nothing being set.
 
 # 01.07.01
 
 **Use case Name:** SeeTodayHabit
 
-**Goal:** show user’s today’s habits
+**Goal:** Show user’s today’s habits
 
-**Trigger:** user choose “show my today habit” option
+**Trigger:** User choose “show my today habit” option
 
-**Precondition:** N/A
+**Precondition:** User logged into the account
 
-**Postcondition:** user’s today’s habit is exhibited on view
+**Postcondition:** User’s today’s habit is exhibited on view
 
 **Basic flow:**
 
@@ -189,9 +187,9 @@
 
 **Trigger:** User choose the “show status” option
 
-**Precondition:** N/A
+**Precondition:** User logged into the account
 
-**Postcondition:** Visual and statistical indicator showing user’s following statu for each habit
+**Postcondition:** Visual and statistical indicator showing user’s following status for each habit
 
 **Basic flow:**
 
@@ -209,11 +207,11 @@
 
 **Use Case Name:** AddHabitEvent
 
-**Goal:** the user can add habit event to user habit history 
+**Goal:** The user can add habit event to user habit history 
 
-**Trigger:** user selects the add habit event   
+**Trigger:** User selects the add habit event   
 
-**Precondition:** user must select a planned habit, and user must be owner of the habit  
+**Precondition:** User must select a planned habit, and user must be owner of the habit  
 
 **Postcondition:** On success, a habit event is added to the user’s habit history
 
@@ -239,11 +237,11 @@
 
 **Use Case Name:** AddEventComment
 
-**Goal:** the user can add comments to habit events
+**Goal:** The user can add comments to habit events
 
-**Trigger:** user selects the add comment to habit event
+**Trigger:** User selects the add comment to habit event
 
-**Precondition:** user must be the owner of the habit event and comment must be 20 characters at most
+**Precondition:** User must be the owner of the habit event and comment must be 20 characters at most
 
 **Postcondition:** On success, a comment is added to the user’s habit event
 
@@ -270,11 +268,11 @@
 
 **Use Case Name:** AddEventPhoto
 
-**Goal:** the user can add photos to habit events
+**Goal:** The user can add photos to habit events
 
-**Trigger:** user selects the add photo to habit event
+**Trigger:** User selects the add photo to habit event
 
-**Precondition:** user must be the owner of the habit event
+**Precondition:** User must be the owner of the habit event
 
 **Postcondition:** On success, a photo is added to the user’s habit event
 
@@ -301,11 +299,11 @@
 
 **Use Case Name:** ViewHabitEvent
 
-**Goal:** the user can view a habit event and all its available details
+**Goal:** The user can view a habit event and all its available details
 
-**Trigger:** user selects a habit event
+**Trigger:** User selects a habit event
 
-**Precondition:** user must be the owner of the habit event, or has permission from the owner of the habit event 
+**Precondition:** User must be the owner of the habit event, or has permission from the owner of the habit event 
 
 **Postcondition:** On success, a habit event is displayed with all its available information
 
@@ -322,11 +320,11 @@
 
 **Use Case Name:** EditHabitEvent
 
-**Goal:** the user can edit the details of a habit event
+**Goal:** The user can edit the details of a habit event
 
-**Trigger:** user selects edit habit event
+**Trigger:** User selects edit habit event
 
-**Precondition:** user must be the owner of the habit event
+**Precondition:** User must be the owner of the habit event
 
 **Postcondition:** On success, a habit event is updated with all the user edits
 
@@ -353,11 +351,11 @@
 
 **Use Case Name:** DeleteHabitEvent
 
-**Goal:** the user can delete a habit event
+**Goal:** The user can delete a habit event
 
-**Trigger:** user selects delete habit event
+**Trigger:** User selects delete habit event
 
-**Precondition:** user must be the owner of the habit event
+**Precondition:** User must be the owner of the habit event
 
 **Postcondition:** On success, a habit event deleted and removed from user habit history
 
@@ -383,11 +381,11 @@
 
 **Use Case Name:** ImageLimits
 
-**Goal:** all stored photographic images are under 65536 bytes each
+**Goal:** All stored photographic images are under 65536 bytes each
 
-**Trigger:** a photographic image is uploaded 
+**Trigger:** A photographic image is uploaded 
 
-**Precondition:** N/A
+**Precondition:** The user know which image he/she want to upload
 
 **Postcondition:** On success, the photographic image is either stored or a warning is displayed
 
@@ -412,19 +410,16 @@
 
 **Goal:** Uniquely identify each user
 
-**Trigger:** N/A
+**Trigger:** User register an new account
 
-**Precondition:** N/A
+**Precondition:** User need to success register an new account
 
-**Postcondition:** N/A
+**Postcondition:** A unique ID is assigned to the user
 
 **Basic flow:**
 
  * Assign a unique ID to each user when register
 
-**Alternative flow:** 
-
- * N/A
 
 # 04.01.01
 
@@ -432,11 +427,11 @@
 
 **Use Case Name:** ViewHabitHistory
 
-**Goal:** view the users habit history
+**Goal:** View the users habit history
 
-**Trigger:** user selects view habit history
+**Trigger:** User selects view habit history
 
-**Precondition:** user must be the owner of habit history
+**Precondition:** User must be the owner of habit history
 
 **Postcondition:** On success, a list of the user habit events are displayed, sorted from most recent to least recent
 
@@ -462,11 +457,11 @@
 
 **Use Case Name:** FilterHabitHistoryType
 
-**Goal:** view the habit history of particular habits
+**Goal:** View the habit history of particular habits
 
-**Trigger:** user selects add habit type filter
+**Trigger:** User selects add habit type filter
 
-**Precondition:** user must be the owner of habit history
+**Precondition:** User must be the owner of habit history
 
 **Postcondition:** On success, a list of the user habit events that are specific to a type of habit are displayed
 
@@ -500,11 +495,11 @@
 
 **Use Case Name:** FilterHabitHistoryComment
 
-**Goal:** view the habit history with certain comments
+**Goal:** View the habit history with certain comments
 
-**Trigger:** user selects add habit comment filter
+**Trigger:** User selects add habit comment filter
 
-**Precondition:** user must be the owner of habit history
+**Precondition:** User must be the owner of habit history
 
 **Postcondition:** On success, a list of the user habit events that have a specific text in the comment are displayed
 
