@@ -55,7 +55,7 @@ Status: **Incomplete**
 
 ### US 01.08.01 #
 As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.  
-Deadline: Monday, 4 December 2017
+Deadline: Monday, 4 December 2017  
 Status: **Incomplete**
 
 [Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
@@ -73,7 +73,7 @@ Status: **Incomplete**
 
 ### US 02.03.01 #
 As a participant, I want a habit event to have an optional photograph to record what happened.  
-Deadline: Monday, 4 December 2017
+Deadline: Monday, 4 December 2017  
 Status: **Incomplete**
 
 ### US 02.04.01 #
@@ -93,13 +93,13 @@ Status: **Incomplete**
 
 ### US 02.07.01 #
 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.  
-Deadline: Monday, 4 December 2017
+Deadline: Monday, 4 December 2017  
 Status: **Incomplete**  
 *Comment: --Done at the same time as US 02.03.01*
 
 ### US 02.08.01 #
 As a participant, I want a notification for when I fail to complete a habit on time.  
-Deadline: Monday, 4 December 2017
+Deadline: Monday, 4 December 2017  
 Status: **Incomplete**  
 *Comment: --Bonus.*
 
@@ -123,12 +123,12 @@ Status: **Incomplete**
 
 ### US 04.02.01 #
 As a participant, I want to filter my habit history list to show only a particular type of habit.  
-Deadline: Monday, 4 December 2017
+Deadline: Monday, 4 December 2017  
 Status: **Incomplete**
 
 ### US 04.03.01 #
 As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.  
-Deadline: Monday, 4 December 2017
+Deadline: Monday, 4 December 2017  
 Status: **Incomplete**
 
 [Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
@@ -136,18 +136,18 @@ Status: **Incomplete**
 ## Habit Following and Sharing #
 ### US 05.01.01 #
 As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.  
-Deadline: Monday, 4 December 2017
+Deadline: Monday, 4 December 2017  
 Status: **Incomplete**  
 *Comment: --How do we find another profile in the first place?*
 
 ### US 05.02.01 #
 As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.  
-Deadline: Monday, 4 December 2017
+Deadline: Monday, 4 December 2017  
 Status: **Incomplete**
 
 ### US 05.03.01 #
 As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.  
-Deadline: Monday, 4 December 2017
+Deadline: Monday, 4 December 2017  
 Status: **Incomplete**
 
 [Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
@@ -160,17 +160,17 @@ Status: **Incomplete**
 
 ### US 06.02.01 #
 As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.  
-Deadline: Monday, 4 December 2017
+Deadline: Monday, 4 December 2017  
 Status: **Incomplete**
 
 ### US 06.03.01 #
 As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.  
-Deadline: Monday, 4 December 2017
+Deadline: Monday, 4 December 2017  
 Status: **Incomplete**
 
 ### US 06.04.01 #
 As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.  
-Deadline: Monday, 4 December 2017
+Deadline: Monday, 4 December 2017  
 Status: **Incomplete**
 
 [Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
@@ -178,7 +178,7 @@ Status: **Incomplete**
 ## Offline Behavior #
 ### US 07.01.01 #
 As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.  
-Deadline: Monday, 4 December 2017
+Deadline: Monday, 4 December 2017  
 Status: **Incomplete**  
 *Comment: --Could be done at the same time we start implementing the web service, whenever that is.*
 
