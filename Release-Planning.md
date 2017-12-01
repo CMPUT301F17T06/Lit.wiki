@@ -156,7 +156,7 @@ Status: **Incomplete**
 ### US 06.01.01 #
 As a participant, I want to optionally attach my current location to a habit event.  
 Deadline: Monday, 13 November 2017  
-Status: **Incomplete**
+Status: **Complete**
 
 ### US 06.02.01 #
 As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.  
