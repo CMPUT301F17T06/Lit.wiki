@@ -1,5 +1,5 @@
 # HabitEvent:
-##Paecelable:
+## Parcelable:
 * http://corochann.com/fast-easy-parcelable-implementation-with-android-studio-parcelable-plugin-641.html
 * copyright by © 2017 corochannNote
 # Location：
