@@ -10,3 +10,7 @@
 ### Location Search:
 * https://github.com/mitchtabian/Google-Maps-Google-Places
 * copyright by @CodingWithMitch 2017
+### Calculate distance:
+* https://stackoverflow.com/questions/14394366/find-distance-between-two-points-on-map-using-google-map-api-v2
+* Licensed under cc by-sa 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+* @author: Usman Kurd
