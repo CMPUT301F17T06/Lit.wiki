@@ -10,6 +10,8 @@ This is the Glossary
 
 **habit location:** A Location attribute set by the user when habit created, indicating where the habit should take place.
 
+**habit reason:** A string attribute of habit. Should explain and describe the habit.
+
 **habit event ID:** the unique ID assigned to a habit when created. Can be used to uniquely identify habit.
 
 **habit event:** A combination of habit name, and its detail info (includes: reason, frequency, owner ..?). Each habit event will be assigned a unique habit event ID.
