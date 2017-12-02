@@ -14,3 +14,6 @@
 * https://stackoverflow.com/questions/14394366/find-distance-between-two-points-on-map-using-google-map-api-v2
 * Licensed under cc by-sa 3.0 https://creativecommons.org/licenses/by-sa/3.0/
 * @author: Usman Kurd
+### Markers
+* https://developers.google.com/maps/documentation/javascript/markers
+* Licensed under the Apache 2.0 License
