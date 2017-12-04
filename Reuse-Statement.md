@@ -7,8 +7,14 @@
 * https://developer.android.com/training/camera/photobasics.html
 * Licensed under the Apache 2.0 License
 
-### Converting photo into base64 binary：
+### Converting image to base64 binary：
 * https://stackoverflow.com/questions/4830711/how-to-convert-a-image-into-base64-string
+* License: https://stackexchange.com/legal/terms-of-service
+* https://www.copyright.gov/legislation/dmca.pdf
+* Use of this answer is under compliance with MIT
+
+### Converting base64 binary to image：
+* https://stackoverflow.com/questions/4837110/how-to-convert-a-base64-string-into-a-bitmap-image-to-show-it-in-a-imageview
 * License: https://stackexchange.com/legal/terms-of-service
 * https://www.copyright.gov/legislation/dmca.pdf
 * Use of this answer is under compliance with MIT
