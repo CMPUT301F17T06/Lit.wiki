@@ -17,3 +17,7 @@
 ### Markers
 * https://developers.google.com/maps/documentation/javascript/markers
 * Licensed under the Apache 2.0 License
+## Test
+### FragmentTest：
+* http://androidapprentice.com/2017/06/05/fragment-test.html
+* @author Android Apprentice 
