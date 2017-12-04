@@ -94,7 +94,7 @@ Status: **Incomplete**
 ### US 02.07.01 #
 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.  
 Deadline: Monday, 4 December 2017  
-Status: **Incomplete**  
+Status: Algorithm complete. Just need to ensure it is used consistently.  
 *Comment: --Done at the same time as US 02.03.01*
 
 ### US 02.08.01 #
@@ -109,7 +109,7 @@ Status: **Incomplete**
 ### US 03.01.01 #
 As a participant, I want to be uniquely identifiable.  
 Deadline: Monday, 13 November 2017  
-Status: **Incomplete**  
+Status: Complete. The username is assumed to be unique.  
 *Comment: --How large of a task is this? Would we have to implement a login/sign up system?*
 
 [Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
@@ -179,7 +179,7 @@ Status: **Incomplete**
 ### US 07.01.01 #
 As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.  
 Deadline: Monday, 4 December 2017  
-Status: **Incomplete**  
+Status: Mostly complete by Riley. Offline is done however online is done separately.  
 *Comment: --Could be done at the same time we start implementing the web service, whenever that is.*
 
 [Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
