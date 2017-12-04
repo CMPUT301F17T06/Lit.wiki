@@ -2,21 +2,30 @@
 ### Parcelable:
 * http://corochann.com/fast-easy-parcelable-implementation-with-android-studio-parcelable-plugin-641.html
 * copyright by © 2017 corochannNote
+
+### Taking photo：
+* https://developer.android.com/training/camera/photobasics.html
+* Licensed under the Apache 2.0 License
+
 ## Location：
 ### Get current location：
 * https://www.youtube.com/watch?v=qS1E-Vrk60E
 * License under Creative Commons Zero license
 * @author Bright Gee Varghese
+
 ### Location Search:
 * https://github.com/mitchtabian/Google-Maps-Google-Places
 * copyright by @CodingWithMitch 2017
+
 ### Calculate distance:
 * https://stackoverflow.com/questions/14394366/find-distance-between-two-points-on-map-using-google-map-api-v2
 * Licensed under cc by-sa 3.0 https://creativecommons.org/licenses/by-sa/3.0/
 * @author: Usman Kurd
+
 ### Markers
 * https://developers.google.com/maps/documentation/javascript/markers
 * Licensed under the Apache 2.0 License
+
 ## Test
 ### FragmentTest：
 * http://androidapprentice.com/2017/06/05/fragment-test.html
