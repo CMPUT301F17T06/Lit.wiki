@@ -26,22 +26,22 @@ Status: **Complete**
 ### US 01.02.01 #
 As a participant, I want a habit to have a plan for what days of the week it should regularly occur.  
 Deadline: Monday, 13 November 2017  
-Status: **Complete **
+Status: **Complete**
 
 ### US 01.03.01 #
 As a participant, I want to view a given habit and its details.   
 Deadline: Monday, 13 November 2017  
-Status: **In Progress by: Steven Weikai Lu**
+Status: **Complete**
 
 ### US 01.04.01 #
 As a participant, I want to edit the details of a habit of mine.  
 Deadline: Monday, 13 November 2017  
-Status: **In Progress by: Steven Weikai Lu**
+Status: **Complete**
 
 ### US 01.05.01 #
 As a participant, I want to delete a habit of mine.  
 Deadline: Monday, 13 November 2017  
-Status: **In Progress by: Steven Weikai Lu**
+Status: **Complete**
 
 ### US 01.06.01 #
 As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.  
@@ -118,18 +118,18 @@ Status: **Complete**. The username is assumed to be unique.
 ### US 04.01.01 #
 As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).  
 Deadline: Monday, 13 November 2017  
-Status: **Incomplete**  
+Status: **Complete**
 *Comment: --Show a list which allows for easier debugging. We can get fancy with sorting later.*
 
 ### US 04.02.01 #
 As a participant, I want to filter my habit history list to show only a particular type of habit.  
 Deadline: Monday, 4 December 2017  
-Status: **Incomplete**
+Status: **PartialComplete**
 
 ### US 04.03.01 #
 As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.  
 Deadline: Monday, 4 December 2017  
-Status: **Incomplete**
+Status: **PartialComplete**
 
 [Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
 
@@ -161,7 +161,7 @@ Status: **Complete**
 ### US 06.02.01 #
 As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.  
 Deadline: Monday, 4 December 2017  
-Status: **Incomplete**
+Status: **Complete**
 
 ### US 06.03.01 #
 As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.  
@@ -171,7 +171,7 @@ Status: **Incomplete**
 ### US 06.04.01 #
 As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.  
 Deadline: Monday, 4 December 2017  
-Status: **Incomplete**
+Status: **Complete**
 
 [Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
 
