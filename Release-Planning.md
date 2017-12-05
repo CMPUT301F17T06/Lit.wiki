@@ -109,7 +109,7 @@ Status: **Incomplete**
 ### US 03.01.01 #
 As a participant, I want to be uniquely identifiable.  
 Deadline: Monday, 13 November 2017  
-Status: Complete. The username is assumed to be unique.  
+Status: **Complete**. The username is assumed to be unique.  
 *Comment: --How large of a task is this? Would we have to implement a login/sign up system?*
 
 [Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
@@ -137,13 +137,13 @@ Status: **Incomplete**
 ### US 05.01.01 #
 As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.  
 Deadline: Monday, 4 December 2017  
-Status: **Incomplete**  
+Status: **Partially Complete**  
 *Comment: --How do we find another profile in the first place?*
 
 ### US 05.02.01 #
 As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.  
 Deadline: Monday, 4 December 2017  
-Status: **Incomplete**
+Status: **Partially Complete**
 
 ### US 05.03.01 #
 As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.  
