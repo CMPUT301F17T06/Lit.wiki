@@ -21,12 +21,12 @@ The status can change as needed and a complete status can be reverted should the
 ### US 01.01.01 #
 As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.  
 Deadline: Monday, 13 November 2017  
-Status: **Testing by: **
+Status: **Complete**
 
 ### US 01.02.01 #
 As a participant, I want a habit to have a plan for what days of the week it should regularly occur.  
 Deadline: Monday, 13 November 2017  
-Status: **Testing by: **
+Status: **Complete **
 
 ### US 01.03.01 #
 As a participant, I want to view a given habit and its details.   
