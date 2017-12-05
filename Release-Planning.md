@@ -137,13 +137,13 @@ Status: **Incomplete**
 ### US 05.01.01 #
 As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.  
 Deadline: Monday, 4 December 2017  
-Status: **Partially Complete**  
+Status: **Partially Complete**Needs approval functionality  
 *Comment: --How do we find another profile in the first place?*
 
 ### US 05.02.01 #
 As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.  
 Deadline: Monday, 4 December 2017  
-Status: **Partially Complete**
+Status: **Partially Complete**Needs approval functionality
 
 ### US 05.03.01 #
 As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.  
