@@ -1,2 +1,3 @@
 # UI Mockup
-[[images/login_page.png]]
+
+[[/images/login_page.png]]
