@@ -51,7 +51,7 @@ Status: **Complete**
 ### US 01.07.01 #
 As a participant, I want to see what habits I need to do today.  
 Deadline: Monday, 13 November 2017  
-Status: **complete**
+Status: **incomplete**
 
 ### US 01.08.01 #
 As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.  
@@ -84,12 +84,12 @@ Status: **Complete**
 ### US 02.05.01 #
 As a participant, I want to edit the details of a habit event of mine.  
 Deadline: Monday, 13 November 2017  
-Status: **complete**
+Status: **incomplete**
 
 ### US 02.06.01 #
 As a participant, I want to delete a habit event of mine.  
 Deadline: Monday, 13 November 2017  
-Status: **complete**
+Status: **incomplete**
 
 ### US 02.07.01 #
 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.  
@@ -124,12 +124,12 @@ Status: **Complete**
 ### US 04.02.01 #
 As a participant, I want to filter my habit history list to show only a particular type of habit.  
 Deadline: Monday, 4 December 2017  
-Status: **PartialComplete**
+Status: **Complete**
 
 ### US 04.03.01 #
 As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.  
 Deadline: Monday, 4 December 2017  
-Status: **PartialComplete**
+Status: **Complete**
 
 [Return to top of page.](https://github.com/CMPUT301F17T06/Lit/wiki/Release-Planning#release-planning)
 
@@ -167,7 +167,7 @@ Status: **Complete**
 As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.  
 Deadline: Monday, 4 December 2017  
 Status: **Incomplete**
-
+Comment: **it is easy to implement as long as the following list finished**
 ### US 06.04.01 #
 As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.  
 Deadline: Monday, 4 December 2017  
