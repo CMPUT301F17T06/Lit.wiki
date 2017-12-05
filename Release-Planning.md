@@ -64,22 +64,22 @@ Status: **In progress by Steven Weikai Lu**
 ### US 02.01.01 #
 As a participant, I want to add a habit event to my habit history when I have done a habit as planned.  
 Deadline: Monday, 13 November 2017  
-Status: **Incomplete**
+Status: **Complete**
 
 ### US 02.02.01 #
 As a participant, I want a habit event to have an optional comment of no more than 20 characters.  
 Deadline: Monday, 13 November 2017  
-Status: **Incomplete**
+Status: **Complete**
 
 ### US 02.03.01 #
 As a participant, I want a habit event to have an optional photograph to record what happened.  
 Deadline: Monday, 4 December 2017  
-Status: **Incomplete**
+Status: **Complete**
 
 ### US 02.04.01 #
 As a participant, I want to view a given habit event and all its available details.  
 Deadline: Monday, 13 November 2017  
-Status: **Incomplete**
+Status: **Complete**
 
 ### US 02.05.01 #
 As a participant, I want to edit the details of a habit event of mine.  
@@ -94,7 +94,7 @@ Status: **Incomplete**
 ### US 02.07.01 #
 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.  
 Deadline: Monday, 4 December 2017  
-Status: Algorithm complete. Just need to ensure it is used consistently.  
+Status: **Complete** 
 *Comment: --Done at the same time as US 02.03.01*
 
 ### US 02.08.01 #
