@@ -1,2 +1,2 @@
 # UI Mockup
-![login page](![Kiku](images/login_page.png))
+![login page](images/login_page.png)
