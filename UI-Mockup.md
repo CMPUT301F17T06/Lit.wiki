@@ -1,2 +1,2 @@
 # UI Mockup
-![login page](images/login_page.png)
+[[images/login_page.png]]
