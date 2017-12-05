@@ -51,7 +51,7 @@ Status: **Complete**
 ### US 01.07.01 #
 As a participant, I want to see what habits I need to do today.  
 Deadline: Monday, 13 November 2017  
-Status: **Incomplete**
+Status: **complete**
 
 ### US 01.08.01 #
 As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.  
@@ -84,12 +84,12 @@ Status: **Complete**
 ### US 02.05.01 #
 As a participant, I want to edit the details of a habit event of mine.  
 Deadline: Monday, 13 November 2017  
-Status: **Incomplete**
+Status: **complete**
 
 ### US 02.06.01 #
 As a participant, I want to delete a habit event of mine.  
 Deadline: Monday, 13 November 2017  
-Status: **Incomplete**
+Status: **complete**
 
 ### US 02.07.01 #
 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.  
